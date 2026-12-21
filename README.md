@@ -15,12 +15,6 @@
   </div>
 
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Yxnnxck&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Yxnnxck?label=Followers&style=for-the-badge&color=0e75b6" alt="GitHub followers" />
-</p>
-
-
 ## About Me
 
 I’m a **Software Engineer** and **Co-Founder at Revaliant**, where I work mainly on the technical side of consulting, architecture, and implementation.
