@@ -68,10 +68,10 @@
       100% { opacity: 0; }
     }
   </style>
-
+  
   <text x="460" y="45" class="line l1">Software Engineer · Co-Founder at Revaliant</text>
-  <text x="460" y="45" class="line l2">Backend · Infrastructure · Cybersecurity</text>
-  <text x="460" y="45" class="line l3">Machine Learning · Agentic Systems</text>
-  <text x="460" y="45" class="line l4">Building clean software that reduces complexity</text>
+  <text x="460" y="45" class="line l2">Machine Learning · Robotics</text>
+  <text x="460" y="45" class="line l3">Agentic AI · Intelligent Software Systems</text>
+  <text x="460" y="45" class="line l4">Neural Networks · Model Development · Experimentation</text>
   <text x="460" y="45" class="line l5">Occasionally questioning my own code at 2am</text>
 </svg>
