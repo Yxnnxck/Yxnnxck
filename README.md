@@ -1,100 +1,85 @@
-<!--
-  Yannick Immler — Software Engineer & Co-Founder at Revaliant
-  GitHub: https://github.com/Yxnnxck
-  Webseite: https://www.revaliant.de
-  Focus: Backend, Infrastructure, Cybersecurity, Machine Learning, Agentic Systems
--->
+<div align="center">
 
+# Yannick Immler
 
-  <div align="center">
+<img src="./assets/hero-typing.svg" alt="Animated intro" width="920" />
 
-  # Yannick Immler
-
-  <img src="./assets/hero-typing.svg" alt="Animated intro" width="920" />
-
-  </div>
-
+</div>
 
 ## About Me
 
-I’m a **Software Engineer** and **Co-Founder at Revaliant**, where I work mainly on the technical side of consulting, architecture, and implementation.
+I'm a software engineer, co-founder of [Revaliant](https://www.revaliant.de/) and Master's student in Electrical Engineering and Information Technology at the Technical University of Munich (TUM), specializing in Machine Learning and Robotics.
 
-My focus is on **backend development, infrastructure, cybersecurity, machine learning, and agentic systems**. I enjoy building software, plugins, and automations that solve real problems, simplify workflows, and stay maintainable as systems grow.
+My work focuses on machine learning, agentic systems and software engineering. I'm particularly interested in neural network architectures, model training and optimization, intelligent software systems, and tools that accelerate machine learning experimentation.
 
-A big part of how I approach engineering is reducing unnecessary complexity. I care about **clean code, secure design, reliability in production, and systems that remain understandable over time**.
+I enjoy exploring new technologies, experimenting with different approaches and translating technical ideas into reliable, well-engineered software.
 
-At Revaliant, that technical mindset connects well with a broader digital perspective: the company combines software, consulting, strategy, and growth-oriented digital services, while my own role is centered more strongly on engineering, implementation, and technical quality. Revaliant presents itself around software solutions, consulting, AI, web development, plugins, and IT security.
+## Current Focus
 
+- Development of agentic AI systems and LLM-based applications
+- Neural network development, training and experimentation
+- Computer vision and efficient machine learning architectures
+- Engineering tools that simplify and accelerate ML workflows
 
-## What I Work On
-
-- Designing and building **backend systems** that stay scalable and maintainable
-- Developing **plugins, APIs, and software solutions** for real business workflows
-- Working on **infrastructure and technical foundations** that improve reliability
-- Applying **machine learning and agentic systems** where they create practical value
-- Writing software with a strong emphasis on **clarity, structure, and reduced complexity**
-
-
-## Cybersecurity
-
-Cybersecurity is not just a side interest for me — it is part of how I think about software from the beginning.
-
-I believe security should be considered early in the lifecycle, not added as a last-minute patch. In a world where automation, AI-assisted workflows, and increasingly capable attack patterns are becoming more common, **secure engineering, defensive thinking, and resilient architecture** matter more than ever.
-
-That is also why I spend time on platforms like **Hack The Box** and **TryHackMe**: to keep sharpening practical security awareness, attack surface thinking, and hands-on problem solving beyond everyday development work.
-
-<p align="center">
-  <a href="https://profile.hackthebox.com/profile/019d345f-e4d3-71fb-affa-2693a3b4efc3"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box" /></a>
-  <a href="https://tryhackme.com/p/Yxnnxck?tab=badges"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
-</p>
-
-
+I'm currently building a PyTorch-compatible Python package for visual neural network design and experimentation. The project aims to streamline model development, testing and architectural iteration without requiring repeated changes to the underlying implementation.
 
 ## Tech Stack
 
-### AI and Agents
-<p align="left">
-  <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code — AI coding assistant by Anthropic" />
-  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex — AI code generation" />
-  <img src="https://img.shields.io/badge/OpenClaw-FF6B35?style=for-the-badge&logo=robot&logoColor=white" alt="OpenClaw — AI agent platform" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python programming language" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain — LLM application framework" />
-</p>
+### Machine Learning & AI
 
-### Frontend and Full Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js — React framework" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React — JavaScript UI library" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS — utility-first CSS framework" />
-</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-181717?style=flat-square)
+![A2A](https://img.shields.io/badge/A2A-4285F4?style=flat-square)
 
-### Backend and Data
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js — JavaScript runtime" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL — relational database" />
-  <img src="https://img.shields.io/badge/Redis-CC0000?style=for-the-badge&logo=redis&logoColor=white" alt="Redis — in-memory data store" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL — API query language" />
-</p>
+### Programming Languages
 
-### DevOps and Infrastructure
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker — containerization platform" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes — container orchestration" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services — cloud computing" />
-  <img src="https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white" alt="Hetzner — cloud hosting" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions — CI/CD automation" />
-  <img src="https://img.shields.io/badge/Coolify-6C3FC5?style=for-the-badge&logo=coolify&logoColor=white" alt="Coolify — self-hosted PaaS" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+### Software Engineering & Data
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+### Infrastructure & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=flat-square&logo=hetzner&logoColor=white)
+
+## Cybersecurity
+
+With an academic background in cybersecurity and practical experience in cryptography and high-performance computing, I maintain an interest in system security and secure software engineering.
+
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019d345f-e4d3-71fb-affa-2693a3b4efc3)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Yxnnxck?tab=badges)
 
 ## Connect
 
 <div align="center">
-  <a href="https://www.revaliant.de/" target="_blank"><img src="https://img.shields.io/badge/Revaliant-001A33?style=for-the-badge&color=ffffff" alt="Revaliant" /></a>
-  <a href="https://www.linkedin.com/in/yannick-immler" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yannick.immler@revaliant.de"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Yxnnxck" target="_blank"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+[![Revaliant](https://img.shields.io/badge/Revaliant-001A33?style=for-the-badge)](https://www.revaliant.de/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yannick-immler)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yannick.immler@revaliant.de)
+
 </div>
 
 ---
@@ -107,10 +92,4 @@ That is also why I spend time on platforms like **Hack The Box** and **TryHackMe
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yxnnxck/Yxnnxck/output/pacman-contribution-graph.svg">
     <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Yxnnxck/Yxnnxck/output/pacman-contribution-graph.svg">
   </picture>
-</div>
-
----
-
-<div align="center">
-  <sub>Clean systems. Scalable architecture. Minimal complexity.</sub>
 </div>
